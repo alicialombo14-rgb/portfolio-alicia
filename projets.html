@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réalisations - LOMBO PEMBE Alicia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-creme: #f3f1ed;
+            --noir-charbon: #262622;
+            --accent-moutarde: #d4af37;
+            --bordure: rgba(38, 38, 34, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-creme);
+            color: var(--noir-charbon);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 2rem 5%;
+        }
+
+        /* Barre de navigation horizontale */
+        header nav {
+            max-width: 1050px;
+            width: 100%;
+            margin: 0 auto 2.5rem auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 1px solid var(--bordure);
+            padding-bottom: 1.2rem;
+        }
+
+        header nav h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+            font-weight: 800;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        header nav ul a {
+            text-decoration: none;
+            color: var(--noir-charbon);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-bottom: 0.3rem;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.25s ease;
+        }
+
+        header nav ul a:hover,
+        header nav ul a.actif {
+            border-bottom-color: var(--accent-moutarde);
+        }
+
+        /* Contenu principal */
+        .section-contenu {
+            max-width: 1050px;
+            width: 100%;
+            margin: 0 auto 3rem auto;
+        }
+
+        .numero-section {
+            font-family: 'Syne', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-moutarde);
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-contenu h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            margin-bottom: 0.8rem;
+        }
+
+        .contenu-texte p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            max-width: 68ch;
+            opacity: 0.9;
+        }
+
+        /* Grille de projets */
+        .grille-projets {
+            margin-top: 2rem;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .projet {
+            background-color: #ffffff;
+            border: 1px solid var(--bordure);
+            border-left: 4px solid var(--noir-charbon);
+            padding: 1.8rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            transition: transform 0.25s ease, border-left-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .projet.projet-pleine {
+            grid-column: 1 / -1;
+        }
+
+        .projet:hover {
+            transform: translateY(-3px);
+            border-left-color: var(--accent-moutarde);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+        }
+
+        .projet h3 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--noir-charbon);
+            margin-bottom: 0.25rem;
+        }
+
+        .projet p {
+            font-size: 0.96rem;
+            line-height: 1.7;
+        }
+
+        /* Boutons bas de page */
+        .actions-bas {
+            margin-top: 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .btn-retour,
+        .btn-suivant {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+            border: 1px solid var(--accent-moutarde);
+            padding: 0.85rem 1.6rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-retour:hover,
+        .btn-suivant:hover {
+            background-color: var(--accent-moutarde);
+            color: var(--noir-charbon);
+        }
+
+        footer {
+            max-width: 1050px;
+            width: 100%;
+            margin: 2rem auto 0 auto;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--bordure);
+            font-size: 0.85rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .grille-projets {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>LOMBO PEMBE Alicia</h1>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="projets.html" class="actif">Réalisations</a></li>
+                <li><a href="experience.html">Expérience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-contenu">
+
+            <span class="numero-section">04</span>
+
+            <h2>Mes réalisations</h2>
+
+            <div class="contenu-texte">
+                <p>
+                    De l'idée à la réalisation, découvrez les projets qui
+                    illustrent mon évolution, ma créativité et mon savoir-faire
+                    dans le numérique.
+                </p>
+            </div>
+
+            <div class="grille-projets">
+
+                <article class="projet">
+                    <h3>01. Projet « Gabao Épicerie »</h3>
+
+                    <p>
+                        <strong>Le défi :</strong>
+                        Proposer une solution concrète face aux interruptions
+                        de service des boutiques de quartier entre 13h et 14h.
+                    </p>
+
+                    <p>
+                        <strong>La solution :</strong>
+                        Élaboration du concept « Gabao Épicerie », une
+                        alternative de proximité d'origine gabonaise visant à assurer la continuité
+                        du service pendant l'interruption de leurs activités et à répondre aux besoins des populations.
+                    </p>
+                </article>
+
+                <article class="projet">
+                    <h3>02. Conception de MBOLO en GRC</h3>
+
+                    <p>
+                        <strong>Le projet :</strong>
+                        Conception d'une boutique en ligne proposant
+                        différentes variétés de légumes.
+                    </p>
+
+                    <p>
+                        <strong>L'objectif :</strong>
+                        Mettre en place un système structuré de gestion
+                        des achats permettant aux utilisateurs de découvrir
+                        les produits et d'effectuer leurs commandes.
+                    </p>
+
+                    <p>
+                        Projet réalisé et présenté dans le cadre de ma formation.
+                    </p>
+                </article>
+
+                <article class="projet projet-pleine">
+                    <h3>03. Site Web Portfolio Personnel</h3>
+
+                    <p>
+                        <strong>Le projet :</strong>
+                        Création et personnalisation d'un portfolio numérique
+                        multipage.
+                    </p>
+
+                    <p>
+                        <strong>Les technologies :</strong>
+                        HTML5 et CSS3 pour concevoir une interface moderne,
+                        organisée et adaptée à la présentation de mon parcours,
+                        de mes compétences et de mes réalisations.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="actions-bas">
+                <a href="index.html" class="btn-retour">
+                    ← Retour à l'accueil
+                </a>
+                <a href="experience.html" class="btn-suivant">
+                    Expérience professionnelle →
+                </a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LOMBO PEMBE Alicia - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>

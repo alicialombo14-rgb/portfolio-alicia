@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - LOMBO PEMBE Alicia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-creme: #f3f1ed;
+            --noir-charbon: #262622;
+            --accent-moutarde: #d4af37;
+            --bordure: rgba(38, 38, 34, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-creme);
+            color: var(--noir-charbon);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 2rem 5%;
+        }
+
+        /* Barre de navigation horizontale */
+        header nav {
+            max-width: 1050px;
+            width: 100%;
+            margin: 0 auto 2.5rem auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 1px solid var(--bordure);
+            padding-bottom: 1.2rem;
+        }
+
+        header nav h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+            font-weight: 800;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        header nav ul a {
+            text-decoration: none;
+            color: var(--noir-charbon);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-bottom: 0.3rem;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.25s ease;
+        }
+
+        header nav ul a:hover,
+        header nav ul a.actif {
+            border-bottom-color: var(--accent-moutarde);
+        }
+
+        /* Contenu principal centré */
+        .section-contenu {
+            max-width: 1050px;
+            width: 100%;
+            margin: 0 auto 3rem auto;
+            text-align: center;
+        }
+
+        .numero-section {
+            font-family: 'Syne', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-moutarde);
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-contenu h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            margin-bottom: 1rem;
+        }
+
+        .contenu-texte p {
+            font-size: 1rem;
+            line-height: 1.75;
+            max-width: 62ch;
+            margin: 0 auto 2rem auto;
+            opacity: 0.9;
+        }
+
+        /* Carte d'informations de contact en 3 colonnes */
+        .carte-contact {
+            background-color: #ffffff;
+            border: 1px solid var(--bordure);
+            border-top: 4px solid var(--noir-charbon);
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            text-align: left;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+            transition: border-top-color 0.25s ease;
+        }
+
+        .carte-contact:hover {
+            border-top-color: var(--accent-moutarde);
+        }
+
+        .bloc-info {
+            padding: 0.5rem 1rem;
+            border-left: 3px solid var(--accent-moutarde);
+        }
+
+        .bloc-info strong {
+            display: block;
+            font-family: 'Syne', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--noir-charbon);
+            margin-bottom: 0.45rem;
+        }
+
+        .bloc-info a,
+        .bloc-info span {
+            font-size: 0.98rem;
+            line-height: 1.6;
+            color: var(--noir-charbon);
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .bloc-info a {
+            font-weight: 600;
+            border-bottom: 1px solid var(--accent-moutarde);
+            padding-bottom: 2px;
+            transition: color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .bloc-info a:hover {
+            background-color: var(--accent-moutarde);
+            color: var(--noir-charbon);
+        }
+
+        /* Boutons d'action */
+        .actions-contact {
+            margin-top: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--accent-moutarde);
+            color: var(--noir-charbon);
+            border: 1px solid var(--noir-charbon);
+            padding: 0.95rem 2rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            transition: all 0.25s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+        }
+
+        .btn-retour {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+            border: 1px solid var(--accent-moutarde);
+            padding: 0.8rem 1.6rem;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-retour:hover {
+            background-color: var(--accent-moutarde);
+            color: var(--noir-charbon);
+        }
+
+        footer {
+            max-width: 1050px;
+            width: 100%;
+            margin: 2rem auto 0 auto;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--bordure);
+            font-size: 0.85rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 820px) {
+            .carte-contact {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>LOMBO PEMBE Alicia</h1>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="projets.html">Réalisations</a></li>
+                <li><a href="contact.html" class="actif">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-contenu">
+
+            <span class="numero-section">05</span>
+
+            <h2>Entrons en contact</h2>
+
+            <div class="contenu-texte">
+                <p>
+                    Vous souhaitez échanger autour d'un projet,
+                    d'une opportunité professionnelle, d'un stage
+                    ou simplement en savoir davantage sur mon parcours ?
+                    Je serais ravie d'échanger avec vous.
+                </p>
+            </div>
+
+            <div class="carte-contact">
+
+                <div class="bloc-info">
+                    <strong>Adresse e-mail</strong>
+                    <a href="mailto:alicialombo14@gmail.com">
+                        alicialombo14@gmail.com
+                    </a>
+                </div>
+
+                <div class="bloc-info">
+                    <strong>Téléphone</strong>
+                    <a href="tel:+24100000000">
+                        +241 077715799
+                    </a>
+                </div>
+
+                <div class="bloc-info">
+                    <strong>Localisation</strong>
+                    <span>
+                        Derrière la pédiatrie d'Owendo, Gabon
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="actions-contact">
+                <a href="mailto:alicialombo14@gmail.com" class="btn">
+                    M'envoyer un e-mail
+                </a>
+
+                <a href="index.html" class="btn-retour">
+                    ← Retour à l'accueil
+                </a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LOMBO PEMBE Alicia - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>

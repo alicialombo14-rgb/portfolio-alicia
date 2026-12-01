@@ -1,0 +1,167 @@
+/* Import d'une police éditoriale moderne et élégante */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap');
+
+:root {
+  --bg-creme: #f3f1ed;
+  --noir-charbon: #262622;
+  --accent-moutarde: #d4af37;
+  --bordure: rgba(38, 38, 34, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body.page-accueil-centre {
+  background-color: var(--bg-creme);
+  color: var(--noir-charbon);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 5%;
+}
+
+/* En-tête façon couverture de magazine */
+.header-transparent nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--bordure);
+  padding-bottom: 1.5rem;
+}
+
+.header-transparent h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+.header-transparent h1 span {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: var(--accent-moutarde);
+  margin-top: 0.4rem;
+}
+
+/* Photo de profil façon portrait éditorial en noir & blanc */
+.conteneur-photo {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.photo-profil-header {
+  width: 290px;
+  height: 290px;
+  max-width: 150px;
+  max-height: 150px;
+  object-fit: cover;
+  object-position: center top;
+  filter: grayscale(100%) contrast(115%);
+  border: 2px solid var(--noir-charbon);
+  transition: filter 0.4s ease, transform 0.3s ease;
+  display: block;
+}
+
+.photo-profil-header:hover {
+  filter: grayscale(0%) contrast(100%);
+  transform: scale(1.03);
+}
+
+/* Conteneur principal : hors du cadre noir, directement sur le fond crème */
+.conteneur-accueil {
+  max-width: 900px;
+  width: 100%;
+  margin: 3rem auto;
+  padding: 0;
+  background-color: transparent;
+  color: var(--noir-charbon);
+}
+
+.numero-hero {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent-moutarde);
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.conteneur-accueil h2,
+.conteneur-accueil h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--noir-charbon);
+}
+
+.conteneur-accueil p {
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 75ch;
+  color: var(--noir-charbon);
+}
+
+/* Seul le bloc des boutons est encadré en noir charbon */
+.boutons-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding: 2rem 2.5rem;
+  background-color: var(--noir-charbon);
+  border-radius: 2px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.boutons-navigation a {
+  text-decoration: none;
+  padding: 0.85rem 1.8rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border: 1px solid var(--accent-moutarde);
+  color: var(--bg-creme);
+  transition: all 0.3s ease;
+}
+
+.boutons-navigation a:hover {
+  background-color: var(--accent-moutarde);
+  color: var(--noir-charbon);
+}
+.photo-profil {
+    width: 290px;          /* Augmente légèrement la largeur (ex: de 240px à 290px) */
+    height: 290px;         /* Même valeur que width si elle est ronde ou carrée */
+    object-fit: cover;     /* Évite que la photo soit écrasée ou étirée */
+    object-position: top;  /* Garde ton visage bien centré en haut */
+    border-radius: 50%;    /* Garde la forme ronde (ou 12px pour des coins légèrement arrondis) */
+    border: 3px solid var(--accent-moutarde);
+}
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #262622;
+    color: #f3f1ed;
+    border: 1px solid #d4af37;
+    padding: 0.85rem 1.6rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background-color: #d4af37;
+    color: #262622;
+}

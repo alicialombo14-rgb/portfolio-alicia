@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences - LOMBO PEMBE Alicia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-creme: #f3f1ed;
+            --noir-charbon: #262622;
+            --accent-moutarde: #d4af37;
+            --bordure: rgba(38, 38, 34, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-creme);
+            color: var(--noir-charbon);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 2rem 5%;
+        }
+
+        /* Barre de navigation horizontale */
+        header nav {
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto 2.5rem auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 1px solid var(--bordure);
+            padding-bottom: 1.2rem;
+        }
+
+        header nav h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+            font-weight: 800;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        header nav ul a {
+            text-decoration: none;
+            color: var(--noir-charbon);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-bottom: 0.3rem;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.25s ease;
+        }
+
+        header nav ul a:hover,
+        header nav ul a.actif {
+            border-bottom-color: var(--accent-moutarde);
+        }
+
+        /* Contenu principal */
+        .section-contenu {
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto 3rem auto;
+        }
+
+        .entete-section {
+            margin-bottom: 2.2rem;
+        }
+
+        .numero-section {
+            font-family: 'Syne', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-moutarde);
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-contenu h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            margin-bottom: 0.8rem;
+        }
+
+        .accroche-section {
+            font-size: 1.05rem;
+            line-height: 1.65;
+            max-width: 68ch;
+            opacity: 0.88;
+        }
+
+        /* Grille de cartes */
+        .grille-competences {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .carte {
+            background-color: #ffffff;
+            border: 1px solid var(--bordure);
+            border-left: 4px solid var(--noir-charbon);
+            padding: 1.8rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease, border-left-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        /* La 5e carte (Qualités personnelles) s'étend proprement sur toute la largeur en bas */
+        .carte.carte-pleine {
+            grid-column: 1 / -1;
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+            border-left: 4px solid var(--accent-moutarde);
+        }
+
+        .carte:hover {
+            transform: translateY(-3px);
+            border-left-color: var(--accent-moutarde);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+        }
+
+        .index-carte {
+            font-family: 'Syne', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--accent-moutarde);
+            letter-spacing: 1.5px;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .carte h3 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.85rem;
+        }
+
+        .carte p {
+            font-size: 0.96rem;
+            line-height: 1.7;
+            margin-bottom: 1.2rem;
+        }
+
+        .tags-outils {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            padding-top: 0.9rem;
+            border-top: 1px solid var(--bordure);
+        }
+
+        .carte.carte-pleine .tags-outils {
+            border-top-color: rgba(243, 241, 237, 0.2);
+        }
+
+        .tag {
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 0.3rem 0.7rem;
+            background-color: var(--bg-creme);
+            color: var(--noir-charbon);
+            border: 1px solid var(--bordure);
+        }
+
+        /* Boutons bas de page */
+        .actions-bas {
+            margin-top: 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .btn-nav {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+            border: 1px solid var(--accent-moutarde);
+            padding: 0.85rem 1.6rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-nav:hover {
+            background-color: var(--accent-moutarde);
+            color: var(--noir-charbon);
+        }
+
+        footer {
+            max-width: 1000px;
+            width: 100%;
+            margin: 2rem auto 0 auto;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--bordure);
+            font-size: 0.85rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .grille-competences {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>LOMBO PEMBE Alicia</h1>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="competences.html" class="actif">Compétences</a></li>
+                <li><a href="projets.html">Réalisations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-contenu">
+
+            <div class="entete-section">
+                <span class="numero-section">03</span>
+                <h2>Mes compétences & qualités</h2>
+                <p class="accroche-section">
+                    À la croisée de l'informatique et de la gestion, je développe des compétences complémentaires qui me permettent d'appréhender les enjeux numériques et organisationnels des entreprises.
+                </p>
+            </div>
+
+            <div class="grille-competences">
+
+                <article class="carte">
+                    <div>
+                        <span class="index-carte">03.1</span>
+                        <h3>Développement informatique</h3>
+                        <p>
+                            HTML5, CSS3 et JavaScript : structuration, conception et personnalisation de pages web.
+                        </p>
+                    </div>
+                    <div class="tags-outils">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="carte">
+                    <div>
+                        <span class="index-carte">03.2</span>
+                        <h3>Bases de données</h3>
+                        <p>
+                            Initiation à la modélisation des données, au langage SQL et à l'organisation des informations dans les systèmes informatiques.
+                        </p>
+                    </div>
+                    <div class="tags-outils">
+                        <span class="tag">Modélisation</span>
+                        <span class="tag">SQL (Initiation)</span>
+                        <span class="tag">Systèmes d'information</span>
+                    </div>
+                </article>
+
+                <article class="carte">
+                    <div>
+                        <span class="index-carte">03.3</span>
+                        <h3>Gestion & Organisation</h3>
+                        <p>
+                            Analyse des besoins, organisation des activités, gestion de projets et compréhension du fonctionnement des entreprises.
+                        </p>
+                    </div>
+                    <div class="tags-outils">
+                        <span class="tag">Analyse des besoins</span>
+                        <span class="tag">Gestion de projet</span>
+                        <span class="tag">Organisation</span>
+                    </div>
+                </article>
+
+                <article class="carte">
+                    <div>
+                        <span class="index-carte">03.4</span>
+                        <h3>Outils numériques</h3>
+                        <p>
+                            Visual Studio Code, Microsoft Word, Excel et PowerPoint : utilisation des outils numériques pour la production et l'organisation du travail.
+                        </p>
+                    </div>
+                    <div class="tags-outils">
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Word</span>
+                        <span class="tag">Excel</span>
+                        <span class="tag">PowerPoint</span>
+                    </div>
+                </article>
+
+                <article class="carte carte-pleine">
+                    <div>
+                        <span class="index-carte">03.5</span>
+                        <h3>Qualités personnelles</h3>
+                        <p>
+                            Esprit d'analyse, rigueur, créativité, curiosité intellectuelle, persévérance et capacité à travailler en équipe.
+                        </p>
+                    </div>
+                    <div class="tags-outils">
+                        <span class="tag">Esprit d'analyse</span>
+                        <span class="tag">Rigueur</span>
+                        <span class="tag">Créativité</span>
+                        <span class="tag">Curiosité</span>
+                        <span class="tag">Persévérance</span>
+                        <span class="tag">Travail d'équipe</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="actions-bas">
+                <a href="apropos.html" class="btn-nav">← À propos</a>
+                <a href="projets.html" class="btn-nav">Mes réalisations →</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LOMBO PEMBE Alicia - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

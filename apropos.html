@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - LOMBO PEMBE Alicia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-creme: #f3f1ed;
+            --noir-charbon: #262622;
+            --accent-moutarde: #d4af37;
+            --bordure: rgba(38, 38, 34, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-creme);
+            color: var(--noir-charbon);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 2rem 5%;
+        }
+
+        header nav {
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto 2.5rem auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 1px solid var(--bordure);
+            padding-bottom: 1.2rem;
+        }
+
+        header nav h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+            font-weight: 800;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        header nav ul a {
+            text-decoration: none;
+            color: var(--noir-charbon);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-bottom: 0.3rem;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.25s ease;
+        }
+
+        header nav ul a:hover,
+        header nav ul a.actif {
+            border-bottom-color: var(--accent-moutarde);
+        }
+
+        .section-contenu {
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto 3rem auto;
+        }
+
+        .numero-section {
+            font-family: 'Syne', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-moutarde);
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-contenu h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            margin-bottom: 1rem;
+        }
+
+        .contenu-texte p {
+            font-size: 1rem;
+            line-height: 1.75;
+            max-width: 68ch;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .grille-apropos {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .carte-apropos {
+            background-color: #ffffff;
+            border: 1px solid var(--bordure);
+            border-left: 4px solid var(--noir-charbon);
+            padding: 1.8rem;
+            transition: transform 0.25s ease, border-left-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .carte-apropos:hover {
+            transform: translateY(-3px);
+            border-left-color: var(--accent-moutarde);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+        }
+
+        .carte-apropos h3 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+        }
+
+        .carte-apropos p {
+            font-size: 0.96rem;
+            line-height: 1.7;
+            margin-bottom: 0.9rem;
+        }
+
+        .carte-apropos p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Barre des deux boutons identiques en bas */
+        .zone-bouton {
+            margin-top: 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .btn-nav {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+            border: 1px solid var(--accent-moutarde);
+            padding: 0.9rem 1.8rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-nav:hover {
+            background-color: var(--accent-moutarde);
+            color: var(--noir-charbon);
+        }
+
+        footer {
+            max-width: 1000px;
+            width: 100%;
+            margin: 2rem auto 0 auto;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--bordure);
+            font-size: 0.85rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .grille-apropos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>LOMBO PEMBE Alicia</h1>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html" class="actif">À propos</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="projets.html">Réalisations</a></li>
+                <li><a href="experience.html">Expérience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-contenu">
+
+            <span class="numero-section">02</span>
+
+            <h2>À propos de moi</h2>
+
+            <div class="contenu-texte">
+                <p>
+                    Étudiante en 3e année de Licence Professionnelle en Informatique de Gestion, j'allie technique, organisation, analyse et marketing au service de la performance des organisations.
+                </p>
+            </div>
+
+            <div class="grille-apropos">
+
+                <div class="carte-apropos">
+                    <h3>02.1 Mon parcours</h3>
+                    <p>
+                        <strong>2024 :</strong> Terminale et obtention de mon baccalauréat série B au <strong>Lycée Paul Emane Eyeghe</strong>.
+                    </p>
+                    <p>
+                        <strong>2024 — 2025 :</strong> Première année en tronc commun à l'<strong>Institut National des Sciences de Gestion (INSG)</strong>.
+                    </p>
+                    <p>
+                        <strong>2025 — 2026  :</strong> Deuxième année en spécialisation <strong>Informatique de Gestion</strong>, suivie de ma troisième année actuelle (2026-2027).
+                    </p>
+                </div>
+
+                <div class="carte-apropos">
+                    <h3>02.2 Mon objectif</h3>
+                    <p>
+                        Ne pas laisser mes connaissances uniquement sur les bancs de l'école, mais me perfectionner continuellement afin d'être directement utile aux organisations.
+                    </p>
+                    <p>
+                        Mon approche vise à transformer chaque savoir acquis en solutions concrètes qui améliorent les méthodes de travail et soutiennent la transformation numérique.
+                    </p>
+                </div>
+
+                <div class="carte-apropos">
+                    <h3>02.3 Ma personnalité</h3>
+                    <p>
+                        Rigoureuse, objective, curieuse et persévérante, je n'abandonne jamais face aux défis et j'aime apprendre de nouvelles choses chaque jour.
+                    </p>
+                    <p>
+                        J'accorde une grande importance au sens des responsabilités et à la qualité du travail accompli, en considérant chaque nouvelle expérience comme une occasion de progresser.
+                    </p>
+                </div>
+
+                <div class="carte-apropos">
+                    <h3>02.4 Mon ambition pour l'avenir</h3>
+                    <p>
+                        Obtenir mon diplôme et mettre à profit l'ensemble de mes compétences acquises tout au long de mon parcours académique pour apporter une réelle valeur ajoutée à une entreprise, contribuer à son développement et participer activement à l'atteinte de ses objectifs.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="zone-bouton">
+                <a href="index.html" class="btn-nav">← Retour à l'accueil</a>
+                <a href="competences.html" class="btn-nav">Mes compétences →</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LOMBO PEMBE Alicia - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>

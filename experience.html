@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expérience professionnelle - LOMBO PEMBE Alicia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-creme: #f3f1ed;
+            --noir-charbon: #262622;
+            --accent-moutarde: #d4af37;
+            --bordure: rgba(38, 38, 34, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-creme);
+            color: var(--noir-charbon);
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 2rem 5%;
+        }
+
+        header nav {
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto 2.5rem auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 1px solid var(--bordure);
+            padding-bottom: 1.2rem;
+        }
+
+        header nav h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+            font-weight: 800;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        header nav ul a {
+            text-decoration: none;
+            color: var(--noir-charbon);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-bottom: 0.3rem;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.25s ease;
+        }
+
+        header nav ul a:hover,
+        header nav ul a.actif {
+            border-bottom-color: var(--accent-moutarde);
+        }
+
+        .section-contenu {
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto 3rem auto;
+        }
+
+        .numero-section {
+            font-family: 'Syne', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-moutarde);
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-contenu h2 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            margin-bottom: 1.5rem;
+        }
+
+        .carte-experience {
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+            border-left: 5px solid var(--accent-moutarde);
+            padding: 2.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .carte-experience h3 {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.3rem;
+            color: var(--accent-moutarde);
+            margin-bottom: 1rem;
+        }
+
+        .carte-experience p {
+            font-size: 1rem;
+            line-height: 1.75;
+            margin-bottom: 1rem;
+        }
+
+        .carte-experience p:last-child {
+            margin-bottom: 0;
+        }
+
+        .zone-bouton {
+            margin-top: 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .btn-nav {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--noir-charbon);
+            color: var(--bg-creme);
+            border: 1px solid var(--accent-moutarde);
+            padding: 0.9rem 1.8rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-nav:hover {
+            background-color: var(--accent-moutarde);
+            color: var(--noir-charbon);
+        }
+
+        footer {
+            max-width: 1000px;
+            width: 100%;
+            margin: 2rem auto 0 auto;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--bordure);
+            font-size: 0.85rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>LOMBO PEMBE Alicia</h1>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="projets.html">Réalisations</a></li>
+                <li><a href="experience.html" class="actif">Expérience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-contenu">
+
+            <span class="numero-section">05</span>
+            <h2>Expérience professionnelle</h2>
+
+            <div class="carte-experience">
+                <h3>Prête à relever mon premier défi en entreprise</h3>
+                <p>
+                    Bien que je ne dispose pas encore d'une première expérience salariée ou de stage en entreprise, mes réalisations académiques m'ont permis d'acquérir de solides bases pratiques en analyse, organisation et conception numérique.
+                </p>
+                <p>
+                    Sérieuse, motivée et dotée d'une grande capacité d'apprentissage, je suis prête à m'investir pleinement et à prouver mes compétences dès que l'occasion m'en sera donnée.
+                </p>
+            </div>
+
+            <div class="zone-bouton">
+                <a href="projets.html" class="btn-nav">← Mes réalisations</a>
+                <a href="contact.html" class="btn-nav">Me contacter →</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LOMBO PEMBE Alicia - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
